@@ -1,0 +1,5 @@
+101,Anna Nguyen,3.74
+102,Binh Tran,3.21
+103,Chi Le,3.95
+104,Duc Pham,2.88
+105,Luan Hoang,3.41
